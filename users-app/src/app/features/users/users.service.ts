@@ -109,4 +109,13 @@ export class UsersService {
     ];
     return of(updated).pipe(delay(350));
   }
+
+  remove(id: string): Observable<void> {
+    const exists = this.users.some((user) => user.id === id);
+    if (!exists) {
+      return throwError(() => new Error('Usuário não encontrado'));
+    }
+    this.users = this.users.filter((user) => user.id !== id);
+    return of(undefined).pipe(delay(300));
+  }
 }

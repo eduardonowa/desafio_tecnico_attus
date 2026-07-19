@@ -1,0 +1,92 @@
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --color-surface: #f3f5f8;
+  --color-surface-elevated: #ffffff;
+  --color-surface-muted: #fafbfd;
+  --color-surface-page-top: #f7f9fc;
+  --color-surface-glow: #dbe7f5;
+  --color-surface-chip: #eef2f7;
+  --color-surface-skeleton: #e8edf3;
+  --color-surface-skeleton-shine: #f4f7fb;
+
+  /* Text / ink */
+  --color-ink: #1c2430;
+  --color-ink-muted: #5b6777;
+  --color-ink-subtle: #7a8698;
+  --color-ink-icon: #94a3b8;
+  --color-on-brand: #ffffff;
+
+  /* Brand & accent */
+  --color-brand: #1e3a5f;
+  --color-brand-soft: #e8eef6;
+  --color-accent: #2563eb;
+  --color-accent-soft: #93c5fd;
+  --color-focus-ring: rgba(37, 99, 235, 0.15);
+
+  /* Danger */
+  --color-danger: #dc2626;
+  --color-danger-soft: rgba(220, 38, 38, 0.08);
+  --color-danger-surface: #fee2e2;
+
+  /* Borders */
+  --color-line: #e2e7ee;
+  --color-line-strong: #c9d4e3;
+  --color-line-dashed: #cfd8e3;
+
+  /* Layout */
+  --layout-max-width: 1080px;
+  --layout-gutter: 1.25rem;
+  --layout-gutter-sm: 1rem;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-card: 0 1px 2px rgba(28, 36, 48, 0.04), 0 8px 24px rgba(28, 36, 48, 0.04);
+  --shadow-card-hover: 0 2px 4px rgba(28, 36, 48, 0.05), 0 12px 28px rgba(28, 36, 48, 0.06);
+
+  /* Motion */
+  --motion-fast: 160ms;
+  --motion-shimmer: 1.2s;
+  --ease-standard: ease;
+
+  /* Typography */
+  --font-family-base: Roboto, 'Helvetica Neue', sans-serif;
+  --font-size-xs: 0.7rem;
+  --font-size-sm: 0.8rem;
+  --font-size-md: 0.875rem;
+  --font-size-base: 0.95rem;
+  --font-size-lg: 1.05rem;
+  --font-size-xl: 1.15rem;
+  --font-size-title: 1.2rem;
+
+  /* Focus */
+  --focus-outline-width: 3px;
+  --focus-outline-offset: 2px;
+
+  /* Z-index */
+  --z-sticky: 2;
+  --z-fab: 3;
+  --z-skip-link: 1000;
+
+  /* Breakpoints (for reference in media queries) */
+  --bp-dialog: 520px;
+  --bp-mobile: 720px;
+
+  /* Aliases curtos — compatibilidade com componentes */
+  --surface: var(--color-surface);
+  --surface-elevated: var(--color-surface-elevated);
+  --ink: var(--color-ink);
+  --ink-muted: var(--color-ink-muted);
+  --ink-subtle: var(--color-ink-subtle);
+  --line: var(--color-line);
+  --brand: var(--color-brand);
+  --brand-soft: var(--color-brand-soft);
+  --accent: var(--color-accent);
+  --danger: var(--color-danger);
+  --danger-soft: var(--color-danger-soft);
+  --radius: var(--radius-lg);
+}

@@ -67,4 +67,17 @@ describe('UsersService', () => {
       'Falha ao carregar usuários'
     );
   });
+
+  it('remove usuário existente', async () => {
+    const before = await firstValueFrom(service.list('', 1, 50));
+    await firstValueFrom(service.remove(before.items[0].id));
+    const after = await firstValueFrom(service.list('', 1, 50));
+    expect(after.total).toBe(before.total - 1);
+  });
+
+  it('falha ao remover id inexistente', async () => {
+    await expect(firstValueFrom(service.remove('missing'))).rejects.toThrow(
+      'Usuário não encontrado'
+    );
+  });
 });
